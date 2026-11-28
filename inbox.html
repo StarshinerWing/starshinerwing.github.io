@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Projects - Starshiner Blogs</title>
+    <link rel="stylesheet" href="styles.css?v=18">
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <div class="pinned-image-left">
+      <img src="images/leafysidebarsleft.png">
+    </div>
+    <div class="pinned-image-right">
+      <img src="images/leafysidebarsright.png">
+    </div>
+
+    <header class="top-header">
+      <h1>Starshiner Blogs</h1>
+      <div class="header-buttons">
+        <a href="index" class="posts-btn">Posts</a>
+        <a href="about" class="about-btn">About Me</a>
+        <a href="projects" class="projects-btn">Projects</a>
+        <a role="link" aria-disabled="true" class="disabled-btn">Inbox</a>
+        <a href="contact" class="contact-btn">Contact!</a>
+      </div>
+    </header>
+
+    <main class="container">
+      
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="status"></p>
+
+    </main>
+  </body>
+</html>
