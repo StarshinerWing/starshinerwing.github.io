@@ -12,6 +12,7 @@ document.getElementById("contact-form").onsubmit = function() {
   event.preventDefault();
   
   // tell the user we doin something
+  // this doesnt show up but im gonna assume its because checking if result is true is failing immediately so it just skips it and im gonna hope it resolves itself...
   document.getElementById("status").innerHTML = "Submitting form...";
 
   // get the form stuff
@@ -23,14 +24,20 @@ document.getElementById("contact-form").onsubmit = function() {
     body: formData
   });
 
+  /* so it is making it to the sheet. which is good! im happy about that. but the status is fucked up. so result doesnt return true?? does it return anything??? im so used to being able to push basically anything to a variable in spire and have it return true if it works that i didnt really expect this. then again spire doesnt let me do that with asyncs i have to await those but thats like not that big of a deal. im just gonna throw some logs around and see if i can figure out what the hell its returning and if i can read it?? */
+
+  console.log(result);
+
   // im gonna hope this returns a true or false if it succeeds or fails im not sure what else it would do
   // should probably just look it up but whatever
   if (result == true) {
     // everything goes well
+    console.log("working??");
     document.getElementById("status").innerHTML = "Message sent to inbox! I'll get to it when I can!";
     document.getElementById("contact-form").reset();
   } else {
     // everything goes wrong
+    console.log("not working??");
     document.getElementById("status").innerHTML = "There was a problem submitting your message. Please contact me another way and I'll get to it when I can!";
   }
 }
