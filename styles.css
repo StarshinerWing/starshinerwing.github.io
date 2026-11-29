@@ -11,6 +11,8 @@ body {
 
 /* i spent so long trying to figure out these stupid gradiented borders on the site it was not worth it oh my god but i will be damned if im not going to use them at this point */
 
+/* update: i will be damned, theyre kinda dragging down the site. probably gonna replace them later and redo the sidebars as a whole because man it is UGLY compared to some of the stuff i've been making and am honestly proud of */
+
 .pinned-image-left {
   border-right: 4px dotted #5C3202;
   position: fixed;
@@ -49,6 +51,8 @@ body {
   mask-image: linear-gradient(to left, black 50%, rgba(0, 0, 0, 0.25) 100%);
 }
 
+/* controls for the entire head of the site, including the title (which i need to replace with a logo but keep forgetting) and the buttons at the right. took me a sec to figure out how to align them how i wanted but i realized nesting containers actually works really well */
+
 .top-header {
   position: relative;
   z-index: 10;
@@ -73,6 +77,8 @@ body {
   gap: 12px;
   align-items: center;
 }
+
+/* i could probably condense all this quite a bit but i've just decided to save optimizing the site for another day when im not so busy, the transition thing is really cool though im so glad i figured that out */
 
 .disabled-btn {
   background-color: #33561d;
@@ -140,9 +146,11 @@ body {
   transition: background-color 0.2s ease;
 }
 
-.posts-btn:hover, .contact-btn:hover, .about-btn:hover, .project-btn:hover {
+.posts-btn:hover, .contact-btn:hover, .about-btn:hover, .project-btn:hover, .inbox-btn:hover {
   background-color: #5e9c36;
 }
+
+/* a bunch of blocks that collect together into controlling how the blog posts render, although i also kinda use the "blog post" for most of the boxes on the site. its a really good reusable aesthetic, it just works */
 
 .container {
   position: relative;
@@ -227,6 +235,8 @@ body {
   width: 300px;
 }
 
+/* i suffered with these gradients so much. i knew exactly how i wanted these to look, pretty boxes gradiented to fit the logo of the contact it links to, but i had no idea how to actually execute it. i dug through quite a few google search results to find this solution, its honestly way more effective than i expected. im wondering if i can reuse it to do my sidebars cleaner... */
+
 .email {
   display: inline-flex;
   align-items: center;
@@ -269,6 +279,8 @@ body {
   height: 50px;
   border-radius: 6px;
 }
+
+/* all the code related to making the workshop thumbnails organize themselves and lift when hovered! it turned out great, learned a lot of neat little things workin on this... i dunno, i just hate websites that leave a bunch of janky links hanging in the open and wanted to do something fancy. downside is, these dont actually tell you where they go if the thumbnail of the workshop item doesnt have its name. turn based relics especially is an issue here... i plan to revisit this and find a way to get their names in so its more descriptive, but for now? this is nice.
 
 .workshop-grid {
   display: grid;
@@ -314,6 +326,8 @@ body {
   object-fit: contain;
 }
 
+/* cleaning up the form and making it nice was very...secondary, to getting it to work. i spent a while reading up on how google sheets applications work and didnt fully understand it...but i got there, with a lot of trial and error. this is just thrown together and kinda lazy, it just echoes what the rest of the site already looks like. im not happy with it, but it looks fine, so whatever. i'm probably going to rip this out and redesign it entirely at some point. */
+
 #contact-form {
   display: flex;
   flex-direction: column;
@@ -352,6 +366,8 @@ body {
   min-height: 120px;
 }
 
+/* i just want to quickly highlight this because i was bashing my head at this for a while wondering why it wasnt making the submit button render. i forgot to put the submit button in a class. i am dumb. */
+
 .submit-btn {
   align-self: flex-start;
   background-color: #4a7c2a;
@@ -370,12 +386,16 @@ body {
   background-color: #5e9c36;
 }
 
+/* the statuses look nice but the color is actually kinda similar to the background in retrospect so i'll probably change this? or give them a background that makes them more readable? or something? i dunno. */
+
 #status {
   margin-top: 14px;
   margin-bottom: 0;
   color: #b5c9a8;
   font-weight: bold;
 }
+
+/* i think this is the only place in the site where im not using the dotted border. it felt fitting to use a different border when the speaking voice wasnt my own. its out of place, but in a good way. */
 
 .inbox-ask {
   width: fit-content;
