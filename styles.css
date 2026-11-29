@@ -280,7 +280,7 @@ body {
   border-radius: 6px;
 }
 
-/* all the code related to making the workshop thumbnails organize themselves and lift when hovered! it turned out great, learned a lot of neat little things workin on this... i dunno, i just hate websites that leave a bunch of janky links hanging in the open and wanted to do something fancy. downside is, these dont actually tell you where they go if the thumbnail of the workshop item doesnt have its name. turn based relics especially is an issue here... i plan to revisit this and find a way to get their names in so its more descriptive, but for now? this is nice.
+/* all the code related to making the workshop thumbnails organize themselves and lift when hovered! it turned out great, learned a lot of neat little things workin on this... i dunno, i just hate websites that leave a bunch of janky links hanging in the open and wanted to do something fancy. downside is, these dont actually tell you where they go if the thumbnail of the workshop item doesnt have its name. turn based relics especially is an issue here... i plan to revisit this and find a way to get their names in so its more descriptive, but for now? this is nice. */
 
 .workshop-grid {
   display: grid;
