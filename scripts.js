@@ -7,7 +7,7 @@
 
 // man you know code isnt going to work if i dont tell it what form its supposed to be using, "form.onsubmit" yeah right this is what i get for not sleeping enough
 
-document.getElementById("contact-form").onsubmit = function() {
+document.getElementById("contact-form").onsubmit = async function() {
   // apparently if i dont use this little doohickey the page just refreshes and it immediately deletes what it was trying to send! thats so cool. thats so awesome.
   event.preventDefault();
   
@@ -19,7 +19,7 @@ document.getElementById("contact-form").onsubmit = function() {
   var formData = new FormData(document.getElementById("contact-form"));
 
   // go get this thingy and tell it to work its magic
-  var result = fetch("https://script.google.com/macros/s/AKfycbzFADi1MC-cgMzcL3gm53g8XTaNEzD4iFKvKdquawzkEKFH1jlsLUhYj_QHvdhmcCXH/exec", {
+  var result = await fetch("https://script.google.com/macros/s/AKfycbzFADi1MC-cgMzcL3gm53g8XTaNEzD4iFKvKdquawzkEKFH1jlsLUhYj_QHvdhmcCXH/exec", {
     method: "POST",
     body: formData
   });
@@ -32,6 +32,7 @@ document.getElementById("contact-form").onsubmit = function() {
   // im gonna hope this returns a true or false if it succeeds or fails im not sure what else it would do
   // should probably just look it up but whatever
   // oh, apparently i just do .ok and that just works? i guess?
+  // it didnt just work but apparently async methods arent a crazy thing megacrit made theyre just an actual thing and im supposed to use that here, thats really cool actually i hope this works it would be so cool
   if (result.ok) {
     // everything goes well
     console.log("working??");
