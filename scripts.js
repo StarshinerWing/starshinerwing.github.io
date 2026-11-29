@@ -8,6 +8,8 @@
 // man you know code isnt going to work if i dont tell it what form its supposed to be using, "form.onsubmit" yeah right this is what i get for not sleeping enough
 
 document.getElementById("contact-form").onsubmit = function() {
+  // apparently if i dont use this little doohickey the page just refreshes and it immediately deletes what it was trying to send! thats so cool. thats so awesome.
+  event.preventDefault();
   
   // tell the user we doin something
   document.getElementById("status").innerHTML = "Submitting form...";
